@@ -1,0 +1,18 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "deno",
+			"command": "task",
+			"args": ["test"],
+			"problemMatcher": [
+				"$deno-test"
+			],
+			"group": {
+				"kind": "test",
+				"isDefault": true
+			},
+			"label": "deno: test"
+		}
+	]
+}

@@ -1,0 +1,6 @@
+{
+	"tasks": {
+		"serve": "deno run --watch --allow-net --allow-read src/ts/serve.ts",
+		"test": "deno test --allow-read --allow-net"
+	}
+}
